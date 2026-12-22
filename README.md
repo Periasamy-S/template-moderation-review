@@ -2,8 +2,8 @@
 
 Review page for the template-moderation test run (celebrity check skipped, NSFW and policy checks on).
 
-- `index.html` - the review page (GitHub Pages). Cards show the image, verdict, explanation and the model's vote-by-vote reasoning, with filters for status, category and manual review.
-- `moderation_log_detailed_1500.csv` - one row per image: verdict, category, severity, reason, review status, vote reasoning, manual override and final status.
+- `index.html` - the review page (GitHub Pages). It loads `moderation_results.csv` and `overrides.json` live, so updating those files updates the page (it also refreshes itself every 30 seconds). Cards show the image, verdict, explanation and the model's vote-by-vote reasoning, with filters for status, category and manual review.
+- `moderation_results.csv` - one row per image: verdict, category, severity, reason, review status, vote reasoning, manual override and final status.
 - `overrides.json` - reviewers' Approve / Reject decisions (written by the page).
 
 ## Approve / Reject (shared)
@@ -15,6 +15,6 @@ Review page for the template-moderation test run (celebrity check skipped, NSFW 
 Without a token the page is view-only.
 
 ## Update with new results
-Regenerate `index.html` and the CSV, copy them in, commit and push. Overrides stay in `overrides.json`.
+Replace `moderation_results.csv` (same column layout) and push. The page picks it up on the next load; `index.html` does not need to change. Overrides stay in `overrides.json`.
 
 Images load from the dev CDN (`mediad.erosuniverse.com`). Internal data.

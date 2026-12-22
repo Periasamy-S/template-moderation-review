@@ -1,7 +1,7 @@
 """Merge overrides.json into the detailed CSV: manual_override, override_time, override_by, final_status."""
 import csv, glob, json, os
 ov = json.load(open("overrides.json", encoding="utf-8")) if os.path.exists("overrides.json") else {}
-path = glob.glob("moderation_log_detailed_*.csv")[0]
+path = "moderation_results.csv"
 rows = list(csv.DictReader(open(path, encoding="utf-8")))
 extra = ["manual_override", "override_time", "override_by", "final_status"]
 cols = [c for c in rows[0] if c not in extra] + extra
