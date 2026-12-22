@@ -1,9 +1,9 @@
-# Template moderation check (1000 images)
+# Template moderation check (1500 images)
 
 Review page for the template-moderation test run (celebrity check skipped, NSFW and policy checks on).
 
 - `index.html` - the review page (GitHub Pages). Cards show the image, verdict, explanation and the model's vote-by-vote reasoning, with filters for status, category and manual review.
-- `moderation_log_detailed_1000.csv` - one row per image: verdict, category, severity, reason, review status, vote reasoning, manual override and final status.
+- `moderation_log_detailed_1500.csv` - one row per image: verdict, category, severity, reason, review status, vote reasoning, manual override and final status.
 - `overrides.json` - reviewers' Approve / Reject decisions (written by the page).
 
 ## Approve / Reject (shared)
