@@ -1,4 +1,4 @@
-# Template moderation check (1500 images)
+# Template moderation check (2000 images)
 
 Review page for the template-moderation test run (celebrity check skipped, NSFW and policy checks on).
 
